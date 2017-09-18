@@ -1,4 +1,3 @@
-# Part 1
 ### Prerequisites
 * Python 3 Installed
 * ["Getting started"](https://github.com/jam1garner/pymsc/wiki/Getting-started-with-MSC) page read
