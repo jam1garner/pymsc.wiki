@@ -12,6 +12,6 @@ but if you try printing that using %i we get 0x40490fd0, so what gives? Well, wh
 |subi | subf  |Subtract 2 numbers            |
 |divi | divf  |Divide 1 number from another  |
 |multi| multf |Multiply 2 numbers            |
-|negi | negf  |Flip sign (3 -> -3, -4 -> 4)  |
+|negi | negf  |Flip sign (3 => -3, -4 => 4)  |
 
 [WIP, UNFINISHED, SORRY!]
