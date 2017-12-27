@@ -9,13 +9,15 @@ callFunc 0
 ```
 Now how does this work? First we have `pushInt. script_0`. This is pushing a reference to script 0 onto the stack. A reference to a script is a name that represents it and, in this case, it represents the location, which is used by some commands as the input. At assembly, pymsc assembler takes the reference script_0 and turns it into the location of the script in the file. The next thing that happens is callFunc. What callFunc does is it gets 1 item off the stack and calls the script at that location. Now what does the 0 mean? The parameter for callFunc is the number of arguments. If we do pass arguments they go before the script reference like so:
 ```
+try. label
 pushInt. 1
 pushInt. 2
 pushInt. 3
 pushInt. script_200
-callFunc. 3
+callFunc 3
+label:
 ```
-In this case we pass 3 arguments: 1, 2 and 3 (in that order). Now you may also notice that this time we have a push indicator on the callFunc command (the `.` after the command). Using this you can get a return value from a script. This means a script can be set up to spit out a value which, when the script is run, is pushed onto the stack. Lets look at how a script is set up.
+In this case we pass 3 arguments: 1, 2 and 3 (in that order). Now you may also notice that this time we have a push indicator on the try command (the `.` after the command). Using this you can get a return value from a script. This means a script can be set up to spit out a value which, when the script is run, is pushed onto the stack. Lets look at how a script is set up.
 
 ```
 begin 1,1 
